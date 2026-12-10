@@ -2,6 +2,12 @@ SmartShop – Product Recommendation System
 
 A content-based product recommendation system built using Python and Machine Learning. SmartShop recommends similar products based on product information such as name, category, brand, type, and description.
 
+## Live Demo
+
+Try the application here:
+
+https://smartshop-recommendation.streamlit.app/
+
 Project Overview
 
 SmartShop helps users discover related products through an interactive web application. It uses TF-IDF vectorization and cosine similarity to identify products with similar features.
