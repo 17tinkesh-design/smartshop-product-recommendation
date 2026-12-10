@@ -54,7 +54,7 @@ Installation and Setup
 
 1. Clone the repository
 
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/17tinkesh-design/smartshop-product-recommendation.git
 
 2. Open the project folder
 
