@@ -19,4 +19,8 @@ Thumbs.db
 *.log
 
 # Dataset files
-data/*.csv 
+# Original dataset stays excluded
+data/BigBasket Products.csv
+
+# Allow cleaned dataset
+!data/cleaned_products.csv
